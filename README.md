@@ -1,5 +1,7 @@
 # Kaspa and Odoo
 
+> **Standing Rules:** [STP-KAS/tn-master/docs/STANDING-RULES.md](https://github.com/STP-KAS/tn-master/blob/main/docs/STANDING-RULES.md)
+
 Independent write-up. Not affiliated with Odoo SA, the Odoo Community Association, or the Kaspa developers. [Disclaimer](DISCLAIMER.md). Each statement links to its source. A fit on this page is a reading. It is not a module, a trial, or a claim that Odoo or any partner uses Kaspa.
 
 > **Disclaimer.** The author is an interested individual who tests on Kaspa testnets. Kaspa is open source ([official Kaspa GitHub organization](https://github.com/kaspanet)) and decentralized: anyone can build on it. This page sells a solution reading, not the coin. The solution is a hash, a payment both sides already want, or a timestamp beside a book the company already keeps.
