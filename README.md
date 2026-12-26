@@ -166,6 +166,6 @@ From tn-master and the pin board: say what was measured, what the same code prob
 
 October 2026 audit method: the `odoo/odoo` source on 18.0, 19.0, and 20.0, odoo.com, the Apps store, the KIPs, the KCCs, and kaspa.org. Claims that could not be matched were left out. This December pass re-fetched the about page, the OCA posts linked above, the payment-addon count, and the `kaspa` code search. It did not re-fetch every 19.0 file path. Those paths remain October's.
 
-Review prompt: [COPILOT.md](COPILOT.md).
+Review prompt for Grok Bot: [GROKBOT.md](GROKBOT.md).
 
 This document contains no price and no financial advice.
