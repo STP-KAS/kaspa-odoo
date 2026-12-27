@@ -8,8 +8,10 @@ The study was merged into [STP-KAS/pow-rail](https://github.com/STP-KAS/pow-rail
 
 The fork [STP-KAS/odoo](https://github.com/STP-KAS/odoo) stays `odoo/odoo` branch `20.0`. `STP-STUDY.md` there is a pointer. No payment module was added.
 
-The Testnet 14 escrow log is [docs/tn14-hardened-escrow-2026-12-26.md](https://github.com/STP-KAS/pow-rail/blob/main/docs/tn14-hardened-escrow-2026-12-26.md) in pow-rail. It is an escrow execution. It is not an Odoo test.
+The Testnet 14 logs in `pow-rail` `main` are:
+- [docs/tn14-hardened-escrow-2026-12-26.md](https://github.com/STP-KAS/pow-rail/blob/main/docs/tn14-hardened-escrow-2026-12-26.md) — 26 December hardened escrow execution (not an Odoo test).
+- [docs/tn14-grokbot-audit-2026-12-27.md](https://github.com/STP-KAS/pow-rail/blob/main/docs/tn14-grokbot-audit-2026-12-27.md) and [docs/branch-rails-2026-12-27.md](https://github.com/STP-KAS/pow-rail/blob/main/docs/branch-rails-2026-12-27.md) — 27 December Grok Bot three-host, triple-node Evidence A audit (includes branch byte `17` Odoo study-label seals; local ERP database stays off chain). No company studied (including Odoo SA) uses or endorses Kaspa.
 
-Review prompt for Grok Bot: [GROKBOT.md](GROKBOT.md) on pow-rail is the review of the study. The prompt in this repository asks Bot to confirm the pointer.
+Grok Bot independent review: [GROKBOT.md](https://github.com/STP-KAS/pow-rail/blob/main/GROKBOT.md) on `pow-rail` `main` (27 December 2026 finding published). This repository remains a pointer only.
 
 This document contains no price and no financial advice.
