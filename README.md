@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 # Kaspa and Odoo
 
 > **Standing Rules:** [STP-KAS/tn-master/docs/STANDING-RULES.md](https://github.com/STP-KAS/tn-master/blob/main/docs/STANDING-RULES.md)
@@ -15,3 +19,12 @@ The Testnet 14 logs in `pow-rail` `main` are:
 Grok Bot independent review: [GROKBOT.md](https://github.com/STP-KAS/pow-rail/blob/main/GROKBOT.md) on `pow-rail` `main` (27 December 2026 finding published). This repository remains a pointer only.
 
 This document contains no price and no financial advice.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
